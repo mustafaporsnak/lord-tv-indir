@@ -8,4 +8,4 @@ Bu depoda yalnızca kurulum dosyaları (APK) bulunur. Kaynak kod ayrı ve özel 
 
 **Doğrudan bağlantı (her zaman son sürüm):**
 
-    https://github.com/mustafaporsnak/lord-tv-indir/releases/latest/download/LORD-TV.apk
+    https://github.com/mustafaporsnak/lord-tv-indir/raw/main/LORD-TV.apk
